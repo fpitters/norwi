@@ -1,2 +1,1 @@
-googletrans==4.0.2
-httpx-curl-cffi
+googletrans-curl
